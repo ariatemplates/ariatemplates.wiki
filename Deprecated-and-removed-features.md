@@ -12,7 +12,10 @@ Deprecated features, to be removed in 1.8.1
 Removed in 1.7.1
 ================
 
-[Removal PR](https://github.com/ariatemplates/ariatemplates/pull/1376/)
+**With 1.7.1 version, we change the versioning for patches: instead of 1.7.1A, 1.7.1B... the patches will go 1.7.1.1, 1.7.1.2... etc.
+Also, internal builds that used a dash (1.7-1) will use a dot (1.7.1) instead from now on.**
+
+Other items: ([Removal PR](https://github.com/ariatemplates/ariatemplates/pull/1376/))
 
 * *(deprecated in 1.4.5 via [GH-535](https://github.com/ariatemplates/ariatemplates/pull/535))* `onEmbededElementDispose` in `embed:Element`, use `onEmbeddedElementDispose` instead (typo)
 
