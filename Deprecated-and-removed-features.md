@@ -23,9 +23,23 @@ Removed in 1.7.1
 Removed in 1.6.1
 ================
 
-[Removal PR](https://github.com/ariatemplates/ariatemplates/pull/1057/)
+* Changes due to introduction of noder-js (see also a [blog article](http://ariatemplates.com/blog/2014/05/noder-js-integration-in-aria-templates/)):
+  * `aria.core.ClassMgr` is no longer used for class loading. Its `classComplete` event is no longer raised. Its methods no longer work, except `getBaseLogicalPath` and `unloadClass`.
+  * `aria.core.ClassLoader`, `aria.core.CmlClassLoader`, `aria.core.CSSClassLoader`, `aria.core.JSClassLoader`, `aria.core.ResClassLoader`, `aria.core.TmlClassLoader` and `aria.core.TxtClassLoader` are no longer usable.
+  * It is no longer possible to create an instance of `aria.core.TplClassLoader`. Its static methods still work, though (they are still used internally by the framework).
+  * `aria.core.Cache.content.classes` no longer exists.
+  * In case of errors in the class definition, `Aria.classDefinition` raises exceptions instead of only logging errors.
+  * `Aria.eval` no longer returns the last evaluated expression. The evaluated code is wrapped in a function such that it will be possible to call `return` with the desired return value. For example:
+    
+          var one = Aria.eval("1")
+    
+    has to be replaced, in Aria Templates 1.6.1, by:
+    
+        var one = Aria.eval("return 1")
+  
+  * The build process of applications which create a custom packaging of the Aria Templates framework will has to be updated to support version 1.6.1 of Aria Templates
 
-* some noder-related changes
+Other changes (see [Removal PR](https://github.com/ariatemplates/ariatemplates/pull/1057/)):
 
 * *(deprecated in 1.5.1 via [GH-1044](https://github.com/ariatemplates/ariatemplates/pull/1044), partially in 1.2.6)* `aria.core.CfgBeans.IOAsyncRequestCfg:postData` in favor of `data`
 
