@@ -3,21 +3,22 @@ Removed in 1.7.1
 
 [Removal PR](https://github.com/ariatemplates/ariatemplates/pull/1376/)
 
-* *(deprecated in 1.6.7 via GH-1316)* boolean param for sync requests in `submitJsonRequest`
+* *(deprecated in 1.4.5 via GH-535)* `onEmbededElementDispose` in `embed:Element`
 
-* *(deprecated in 1.6.3 via GH-1124)* `onpopstate` event from utils.History
+* *(deprecated in 1.4.6 via GH-551)* `password` property in `html:TextInput`
+
+* *(deprecated in 1.4.7 via GH-499)* non-standard dataset keys in `aria.utils.Html`
+
+* *(deprecated in 1.5.2 via GH-1086)* `cssClass` in sections and repeaters
 
 * *(deprecated in 1.5.3 via GH-1104)* unused jsunit classes
 
 * *(deprecated in 1.5.3 via GH-1099)* `escape` modifier
 
-* *(deprecated in 1.5.2 via GH-1086)* `cssClass` in sections and repeaters
+* *(deprecated in 1.6.7 via GH-1316)* boolean param for sync requests in `submitJsonRequest`
 
-* *(deprecated in 1.4.7 via GH-499)* non-standard dataset keys in `aria.utils.Html`
+* *(deprecated in 1.6.3 via GH-1124)* `onpopstate` event from utils.History
 
-* *(deprecated in 1.4.6 via GH-551)* `password` property in `html:TextInput`
-
-* *(deprecated in 1.4.5 via GH-535)* `onEmbededElementDispose` in `embed:Element`
 
 Removed in 1.6.1
 ================
