@@ -3,21 +3,21 @@ Removed in 1.7.1
 
 [Removal PR](https://github.com/ariatemplates/ariatemplates/pull/1376/)
 
-* *(deprecated in 1.4.5 via GH-535)* `onEmbededElementDispose` in `embed:Element`
+* *(deprecated in 1.4.5 via [GH-535](https://github.com/ariatemplates/ariatemplates/pull/535))* `onEmbededElementDispose` in `embed:Element`
 
-* *(deprecated in 1.4.6 via GH-551)* `password` property in `html:TextInput`
+* *(deprecated in 1.4.6 via [GH-551](https://github.com/ariatemplates/ariatemplates/pull/551))* `password` property in `html:TextInput`
 
-* *(deprecated in 1.4.7 via GH-499)* non-standard dataset keys in `aria.utils.Html`
+* *(deprecated in 1.4.7 via [GH-499](https://github.com/ariatemplates/ariatemplates/pull/499))* non-standard dataset keys in `aria.utils.Html`
 
-* *(deprecated in 1.5.2 via GH-1086)* `cssClass` in sections and repeaters
+* *(deprecated in 1.5.2 via [GH-1086](https://github.com/ariatemplates/ariatemplates/pull/1086))* `cssClass` in sections and repeaters
 
-* *(deprecated in 1.5.3 via GH-1104)* unused jsunit classes
+* *(deprecated in 1.5.3 via [GH-1104](https://github.com/ariatemplates/ariatemplates/pull/1104))* unused jsunit classes
 
-* *(deprecated in 1.5.3 via GH-1099)* `escape` modifier
+* *(deprecated in 1.5.3 via [GH-1099](https://github.com/ariatemplates/ariatemplates/pull/1099))* `escape` modifier
 
-* *(deprecated in 1.6.7 via GH-1316)* boolean param for sync requests in `submitJsonRequest`
+* *(deprecated in 1.6.7 via [GH-1316](https://github.com/ariatemplates/ariatemplates/pull/1316))* boolean param for sync requests in `submitJsonRequest`
 
-* *(deprecated in 1.6.3 via GH-1124)* `onpopstate` event from utils.History
+* *(deprecated in 1.6.3 via [GH-1124](https://github.com/ariatemplates/ariatemplates/pull/1124))* `onpopstate` event from utils.History
 
 
 Removed in 1.6.1
@@ -45,25 +45,25 @@ If you rely on them in your code, you should set `this._enableMethodEvents = tru
 
 * *(deprecated in 1.2.4)* `sprType` in `FrameCfg` in `AriaSkinBeans`
 
-* *(deprecated in 1.3.2 via GH-254)* Automatic escaping of HTML backward-compatibility (note it can be reenabled as of 1.6.1 via env settings)
+* *(deprecated in 1.3.2 via [GH-254](https://github.com/ariatemplates/ariatemplates/pull/254))* Automatic escaping of HTML backward-compatibility (note it can be reenabled as of 1.6.1 via env settings)
 
-* *(deprecated in 1.4.2 via GH-441)* `aria.utils.History` non-standard backward compatibility compliance
+* *(deprecated in 1.4.2 via [GH-441](https://github.com/ariatemplates/ariatemplates/pull/441))* `aria.utils.History` non-standard backward compatibility compliance
 
-* *(deprecated in 1.4.2 via GH-427)* `aria.widgets.IconLib` class
+* *(deprecated in 1.4.2 via [GH-427](https://github.com/ariatemplates/ariatemplates/pull/427))* `aria.widgets.IconLib` class
 
-* *(deprecated in 1.4.2 via GH-427)*  `{bindRefreshTo}` statement. Use `bindRefreshTo` property in the `{section}` statement configuration
+* *(deprecated in 1.4.2 via [GH-427](https://github.com/ariatemplates/ariatemplates/pull/427))*  `{bindRefreshTo}` statement. Use `bindRefreshTo` property in the `{section}` statement configuration
 
-* *(deprecated in 1.4.9 via GH-669)*  The locales `ko_KO`, `cn_CN`, `tw_TW`, `sp_AR` were deprecated in favor of standards-compliant `ko_KR`, `zh_CN`, `tw_CN`, `ar_SA`
+* *(deprecated in 1.4.9 via [GH-669](https://github.com/ariatemplates/ariatemplates/pull/669))*  The locales `ko_KO`, `cn_CN`, `tw_TW`, `sp_AR` were deprecated in favor of standards-compliant `ko_KR`, `zh_CN`, `tw_CN`, `ar_SA`
 
-* *(deprecated in 1.4.10 via GH-711)* `section`, `Dialog`, `Tooltip`, `Tabpanel` used as containers
+* *(deprecated in 1.4.10 via [GH-711](https://github.com/ariatemplates/ariatemplates/pull/711))* `section`, `Dialog`, `Tooltip`, `Tabpanel` used as containers
 
-* *(deprecated in 1.4.10 via GH-687)* `contentMacro` in `@aria:Dialog`
+* *(deprecated in 1.4.10 via [GH-687](https://github.com/ariatemplates/ariatemplates/pull/687))* `contentMacro` in `@aria:Dialog`
 
-* *(deprecated in 1.4.11 via GH-713)* `bindValue` in `@touch:Slider` in favor of `bind.value`
+* *(deprecated in 1.4.11 via [GH-713](https://github.com/ariatemplates/ariatemplates/pull/713))* `bindValue` in `@touch:Slider` in favor of `bind.value`
 
-* *(deprecated in 1.4.11 via GH-733)* `touch:Dialog` in favor of `touch:Popup`
+* *(deprecated in 1.4.11 via [GH-733](https://github.com/ariatemplates/ariatemplates/pull/733))* `touch:Dialog` in favor of `touch:Popup`
 
-* *(deprecated in 1.4.12 via GH-793)* `TemplateCtxt.getDomId`
+* *(deprecated in 1.4.12 via [GH-793](https://github.com/ariatemplates/ariatemplates/pull/793))* `TemplateCtxt.getDomId`
 
 
 Removed in 1.4.1
