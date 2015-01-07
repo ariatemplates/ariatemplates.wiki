@@ -1,3 +1,8 @@
+Under consideration
+===================
+
+* [List of backlog issues involving backward compatibility removal](https://github.com/ariatemplates/ariatemplates/labels/next-backward-incompatible)
+
 Deprecated features, to be removed in 1.8.1
 ===========================================
 
