@@ -3,21 +3,30 @@ Removed in 1.7.1
 
 [Removal PR](https://github.com/ariatemplates/ariatemplates/pull/1376/)
 
-* *(deprecated in 1.4.5 via [GH-535](https://github.com/ariatemplates/ariatemplates/pull/535))* `onEmbededElementDispose` in `embed:Element`
+* *(deprecated in 1.4.5 via [GH-535](https://github.com/ariatemplates/ariatemplates/pull/535))* `onEmbededElementDispose` in `embed:Element`, use `onEmbeddedElementDispose` instead (typo)
 
-* *(deprecated in 1.4.6 via [GH-551](https://github.com/ariatemplates/ariatemplates/pull/551))* `password` property in `html:TextInput`
+* *(deprecated in 1.4.6 via [GH-551](https://github.com/ariatemplates/ariatemplates/pull/551))* `password` property in `html:TextInput`. Use `attribute.type = password` instead.
 
-* *(deprecated in 1.4.7 via [GH-499](https://github.com/ariatemplates/ariatemplates/pull/499))* non-standard dataset keys in `aria.utils.Html`
+* *(deprecated in 1.4.7 via [GH-499](https://github.com/ariatemplates/ariatemplates/pull/499))* compatibility for non-standard dataset keys in `aria.utils.Html`
 
-* *(deprecated in 1.5.2 via [GH-1086](https://github.com/ariatemplates/ariatemplates/pull/1086))* `cssClass` in sections and repeaters
+* *(deprecated in 1.5.2 via [GH-1086](https://github.com/ariatemplates/ariatemplates/pull/1086))* `cssClass` in sections and repeaters. Use `attributes.classList` instead.
+
+* *(deprecated in 1.5.3 via [GH-1099](https://github.com/ariatemplates/ariatemplates/pull/1099))* `escape` modifier. Use `escapeforhtml` modifier instead.
 
 * *(deprecated in 1.5.3 via [GH-1104](https://github.com/ariatemplates/ariatemplates/pull/1104))* unused jsunit classes
 
-* *(deprecated in 1.5.3 via [GH-1099](https://github.com/ariatemplates/ariatemplates/pull/1099))* `escape` modifier
+* *(deprecated in 1.6.3 via [GH-1124](https://github.com/ariatemplates/ariatemplates/pull/1124))* `onpopstate` event from utils.History. Use `popstate` event instead.
 
-* *(deprecated in 1.6.7 via [GH-1316](https://github.com/ariatemplates/ariatemplates/pull/1316))* boolean param for sync requests in `submitJsonRequest`
+* *(deprecated in 1.6.7 via [GH-1316](https://github.com/ariatemplates/ariatemplates/pull/1316))* boolean param for sync requests in `submitJsonRequest`. Since 1.6.2 the method accepted boolean param (at 4th position) which, when set to `false`, made the request synchronous.
 
-* *(deprecated in 1.6.3 via [GH-1124](https://github.com/ariatemplates/ariatemplates/pull/1124))* `onpopstate` event from utils.History
+  This was deprecated in 1.6.7 in favor of passing an object with options, which is more versatile and apart from setting `async` flag, can be used to override timeout and headers.
+  In other words, if you used
+  
+      submitJsonRequest(.., .., .., false)
+  
+  you should use instead:
+  
+      submitJsonRequest(.., .., .., {async: false})
 
 
 Removed in 1.6.1
