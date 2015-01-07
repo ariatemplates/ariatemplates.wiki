@@ -1,3 +1,9 @@
+Deprecated features, to be removed in 1.8.1
+===========================================
+
+* *(deprecated in 1.6.8 via [GH-1335](https://github.com/ariatemplates/ariatemplates/pull/1335))* A number of skin properties of the Calendar inside `aria.templates.Calendar.[sclass]` were deprecated. Some new properties were added instead. See [this commit](https://github.com/ariatemplates/ariatemplates/commit/ce3a5eee6da41e60ecba8d160e8aee32acd2efa1) for details.
+
+
 Removed in 1.7.1
 ================
 
