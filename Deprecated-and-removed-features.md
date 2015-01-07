@@ -27,11 +27,11 @@ Removed in 1.6.1
 
 * some noder-related changes
 
-* *(deprecated in 1.5.1, partially in 1.2.6)* `aria.core.CfgBeans.IOAsyncRequestCfg:postData` in favor of `data`
+* *(deprecated in 1.5.1 via [GH-1044](https://github.com/ariatemplates/ariatemplates/pull/1044), partially in 1.2.6)* `aria.core.CfgBeans.IOAsyncRequestCfg:postData` in favor of `data`
 
-* *(deprecated in 1.5.1, partially in 1.3.1)* Usage of `useXHRHeader`, `defaultXHRHeader` in `aria.core.IO`
+* *(deprecated in 1.5.1 via [GH-1044](https://github.com/ariatemplates/ariatemplates/pull/1044), partially in 1.3.1)* Usage of `useXHRHeader`, `defaultXHRHeader` in `aria.core.IO`
 
-* *(deprecated in 1.5.1, partially in 1.3.1)* Usage of `useDefaultPostHeader`, `defaultPostHeader`, `useDefaultContentTypeHeader`,
+* *(deprecated in 1.5.1 via [GH-1044](https://github.com/ariatemplates/ariatemplates/pull/1044), partially in 1.3.1)* Usage of `useDefaultPostHeader`, `defaultPostHeader`, `useDefaultContentTypeHeader`,
 `defaultContentTypeHeader` in `aria.core.IO` and `postHeader`, `contentTypeHeader` in `aria.core.CfgBeans:IOAsyncRequestCfg`
 
 
