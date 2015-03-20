@@ -7,7 +7,8 @@ Deprecated features, to be removed in 1.8.1
 ===========================================
 
 * *(deprecated in 1.6.8 via [GH-1335](https://github.com/ariatemplates/ariatemplates/pull/1335))* A number of skin properties of the Calendar inside `aria.templates.Calendar.[sclass]` were deprecated. Some new properties were added instead. See [this commit](https://github.com/ariatemplates/ariatemplates/commit/ce3a5eee6da41e60ecba8d160e8aee32acd2efa1) for details.
-* *(deprecated in 1.7.3 via [GH-1397](https://github.com/ariatemplates/ariatemplates/pull/1397))*. See [this commit](https://github.com/ariatemplates/ariatemplates/commit/7369fa9eb35c5e6f64a2737a608320b71ff12323) for details. **Note that the class `aria.utils.Orientation` has been forgotten, and is not affected by this commit. Therefore it will need to be removed manually**.
+* *(deprecated in 1.7.3 via [GH-1397](https://github.com/ariatemplates/ariatemplates/pull/1397))*. A big refactoring of `aria.core.Browser` and `aria.utils.Device` changed a lot of things in the API. Revert these commits (in the listed order) to remove the backward compatibility layer: [50cddcb4de4ce8df85319091aab7463945090e52](https://github.com/ymeine/ariatemplates/commit/50cddcb4de4ce8df85319091aab7463945090e52) and [925affed591b9702950dc6b90c1ded16790c9525](https://github.com/ymeine/ariatemplates/commit/925affed591b9702950dc6b90c1ded16790c9525). **Note that since this was quite a big change, with additional later modifications and several commits to introduce the compatibility, it is advised to check that all the specific comments delimiting backward compatible code have been removed.**.
+* *(deprecated in 1.7.5 via [GH-1428](https://github.com/ariatemplates/ariatemplates/pull/1428))*. The `WidgetRes`'s error messages keys changed. Revert [this commit](https://github.com/ariatemplates/ariatemplates/commit/c2438b7c57805f2b9f95b905ccaefed49ce5b91b) to remove the backward compatibility layer.
 
 
 Removed in 1.7.1
